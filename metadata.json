@@ -1,0 +1,8 @@
+{
+  "name": "DisasterAssist AI",
+  "description": "Real-time disaster intelligence system for reporting damage and coordinating rescue efforts using AI and smart mapping.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
